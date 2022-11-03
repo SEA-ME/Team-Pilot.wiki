@@ -41,6 +41,7 @@ close #4
 > - Refactor: refactoring code
 > - Test: Test code or Test something
 
+- If don't have an issue number can skip it.
 - [Linking a pull request to an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue)
 
 ## Coding style
